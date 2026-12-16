@@ -1,4 +1,4 @@
-# UniCloud Course Hub
+# UniNest (Team CloudMates)
 
 ## Problem Statement
 University students often struggle to find updated lecture slides, lab sheets, and past exam materials because files are scattered across different messaging apps and personal links. When instructors update a file, students frequently end up studying outdated versions or missing important resources.
